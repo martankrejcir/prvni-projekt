@@ -43,7 +43,7 @@ border-radius: 50px;
 {
 border-radius: 50px;
     border: 20px solid green;
-    
+    color:rgb(255, 255, 255);
 }
 .odkaz
 {
@@ -51,7 +51,7 @@ border-radius: 50px;
 }
 .copyright
 {
-
+color:rgb(255, 255, 255);
 }
 .obrazek
 {
@@ -70,6 +70,7 @@ h2
     font-family: 'Comic sans MS';
     font-size: 30px;
     color: chartreuse;
+    color:rgb(255, 255, 255);
 }
 .tlacitko
 {
@@ -78,4 +79,5 @@ h2
     border: 5px solid black;
     color:rgb(238, 255, 0);
     background-color: hotpink;
+    color:rgb(255, 255, 255);
 }
